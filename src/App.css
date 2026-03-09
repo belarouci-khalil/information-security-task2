@@ -76,6 +76,16 @@ select {
   text-align: center;
 }
 
+.error-msg {
+  color: #c00;
+  background: #fff0f0;
+  border: 1px solid #f5c6c6;
+  padding: 8px 14px;
+  border-radius: 4px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
 .primary-btn {
   padding: 12px 30px;
   font-size: 16px;
